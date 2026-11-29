@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "perWindow": {
     "window-1": {
-      "title": "Anna's Secret Garden",
-      "url": "https://annasgarden.vercel.app/",
-      "blurb": "",
+      "title": "cozyweb — a Sublime collection",
+      "url": "https://sublime.app/collection/cozyweb",
+      "blurb": "It's a whole shelf of hand-made, gatekeeper-free corners of the internet collected by an actual person, and I guarantee you'll come out the other side wanting to build your own weird little site.",
       "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "2026 is the Year of the Zine — Commonplace Zines",
-      "url": "https://commonplacezines.substack.com/p/2026-is-the-year-of-the-zine",
-      "blurb": "A tiny independent newsletter making the case that folded, stapled, gloriously imperfect paper is having its moment again — which feels like an engraved invitation for you to start a zine as your next side quest.",
+      "title": "Announcing the 2026 LensCulture Art Photography Award Winners",
+      "url": "https://www.lensculture.com/articles/laura-sackett-announcing-the-2026-lensculture-art-photography-award-winners",
+      "blurb": "A fresh dump of photographers nobody's told you about yet — staged worlds, strange grain, invented selves — basically a scroll designed to give you your next shoot idea before you finish it.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Red Shiso Mocktail",
-      "url": "https://www.nishikidori.com/en/blog/japanese-cocktail-recipe-red-shiso-mocktail-n119",
-      "blurb": "Red shiso steeps into a shocking electric-magenta that flips color the second citrus hits it, so you get a drink that's half herbal Japanese summer, half chemistry-set party trick — fully worth the photo.",
+      "title": "Doctor Pepo's Tonic (Zero-Proof)",
+      "url": "https://imbibemagazine.com/recipe/zero-proof-recipe-doctor-pepos-tonic/",
+      "blurb": "This one's got apothecary energy — a little spice, a little bitterness, a name fully committed to the bit — and it's exactly the kind of drink worth building a whole evening persona around.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "The Lafayette Hotel's Vintage Lamps",
-      "url": "https://www.homesandgardens.com/interior-design/lafayette-hotel-inspired-table-lamp",
-      "blurb": "You already know a room lives or dies by its lamps — this one's a love letter to the moody, thrifted, hotel-lobby glow you'd absolutely build a whole shoot around.",
+      "title": "Home Tour | Collector's House by Betsy Brown",
+      "url": "https://estliving.com/home-tour-collectors-house-betsy-brown-shepard-davis-architects/",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Miura, Joo Chiat",
-      "url": "https://eatbook.sg/miura-joo-chiat/",
-      "blurb": "You have to walk through a three-storey Joo Chiat shophouse full of independent labels before you find this tiny matcha-and-wagashi counter hiding at the back, which makes getting a daifuku feel like a small side quest you completed.",
+      "title": "Kuro Kare, Havelock II",
+      "url": "https://www.timeout.com/singapore/news/5-new-restaurants-in-singapore-to-check-out-this-september-2026-090326",
+      "blurb": "An 18-seat basement hideout where two ex-fine-dining chefs spend 36 hours on one pot of black curry — that level of unhinged commitment to a single bit is so completely your language, and the off-menu rotation means there's always a reason to go back.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
