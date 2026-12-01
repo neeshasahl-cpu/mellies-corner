@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-01",
   "perWindow": {
     "window-1": {
-      "title": "cozyweb — a Sublime collection",
-      "url": "https://sublime.app/collection/cozyweb",
-      "blurb": "It's a whole shelf of hand-made, gatekeeper-free corners of the internet collected by an actual person, and I guarantee you'll come out the other side wanting to build your own weird little site.",
+      "title": "Coffee Receipt Stories",
+      "url": "https://coffeereceiptstories.com",
+      "blurb": "Tiny illustrated stories drawn on the backs of real coffee receipts by Odding — pure analog, hand-made scrapbook charm, exactly the kind of quiet find you'd want to click through one receipt at a time.",
       "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "Announcing the 2026 LensCulture Art Photography Award Winners",
-      "url": "https://www.lensculture.com/articles/laura-sackett-announcing-the-2026-lensculture-art-photography-award-winners",
-      "blurb": "A fresh dump of photographers nobody's told you about yet — staged worlds, strange grain, invented selves — basically a scroll designed to give you your next shoot idea before you finish it.",
+      "title": "The return of the 'OG Instagram' aesthetic",
+      "url": "https://www.dazeddigital.com/life-culture/article/68363/1/return-og-instagram-aesthetic-curation-social-media-sepia-addison-rae-steve-lacy",
+      "blurb": "",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
@@ -23,16 +23,16 @@
       "isWildcard": false
     },
     "window-4": {
-      "title": "Home Tour | Collector's House by Betsy Brown",
-      "url": "https://estliving.com/home-tour-collectors-house-betsy-brown-shepard-davis-architects/",
-      "blurb": "",
+      "title": "Earthy, Layered Interiors in a Notting Hill Apartment",
+      "url": "https://www.thenordroom.com/earthy-layered-interiors-notting-hill-apartment/",
+      "blurb": "This one's a masterclass in making a room feel warm through texture alone — clay tones, worn textiles, soft pools of lamplight — and I think it'd be a dream reference for that lived-in corner you keep almost building.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Kuro Kare, Havelock II",
-      "url": "https://www.timeout.com/singapore/news/5-new-restaurants-in-singapore-to-check-out-this-september-2026-090326",
-      "blurb": "An 18-seat basement hideout where two ex-fine-dining chefs spend 36 hours on one pot of black curry — that level of unhinged commitment to a single bit is so completely your language, and the off-menu rotation means there's always a reason to go back.",
+      "title": "Dona Manis Heritage Bakehouse, Katong",
+      "url": "https://sethlui.com/dona-manis-heritage-bakehouse-katong-singapore-jan-2026/",
+      "blurb": "The 30-year-old basement banana pie legend finally got a sit-down room in Katong — and it doubles as a stop on a city-wide Monopoly heritage trail, so your pastry run comes with a built-in side quest.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
