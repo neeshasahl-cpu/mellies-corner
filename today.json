@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-03",
   "perWindow": {
     "window-1": {
-      "title": "Coffee Receipt Stories",
-      "url": "https://coffeereceiptstories.com",
-      "blurb": "Tiny illustrated stories drawn on the backs of real coffee receipts by Odding — pure analog, hand-made scrapbook charm, exactly the kind of quiet find you'd want to click through one receipt at a time.",
+      "title": "The Useless Web",
+      "url": "https://theuselessweb.com/",
+      "blurb": "",
       "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "The return of the 'OG Instagram' aesthetic",
-      "url": "https://www.dazeddigital.com/life-culture/article/68363/1/return-og-instagram-aesthetic-curation-social-media-sepia-addison-rae-steve-lacy",
+      "title": "Cool Friends: Ellen Van Dusen (Dusen Dusen)",
+      "url": "https://www.coolstuff.nyc/cool-friends/ellen-van-dusen",
       "blurb": "",
-      "previewImage": "assets/previews/window-2.webp",
+      "previewImage": "assets/previews/window-2-og.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Doctor Pepo's Tonic (Zero-Proof)",
-      "url": "https://imbibemagazine.com/recipe/zero-proof-recipe-doctor-pepos-tonic/",
-      "blurb": "This one's got apothecary energy — a little spice, a little bitterness, a name fully committed to the bit — and it's exactly the kind of drink worth building a whole evening persona around.",
+      "title": "Sixth Hour, A Zero-Proof Drink",
+      "url": "https://imbibemagazine.com/recipe/sixth-hour-a-zero-proof-drink/",
+      "blurb": "",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Earthy, Layered Interiors in a Notting Hill Apartment",
-      "url": "https://www.thenordroom.com/earthy-layered-interiors-notting-hill-apartment/",
-      "blurb": "This one's a masterclass in making a room feel warm through texture alone — clay tones, worn textiles, soft pools of lamplight — and I think it'd be a dream reference for that lived-in corner you keep almost building.",
+      "title": "The Sweetheart Hideaway: Inside a Vintage Love-Motel Dream House",
+      "url": "https://www.dwell.com/article/a-pretty-cool-hotel-tour-sweetheart-hideaway-tour-margaret-corey-bienert-9b7d4205-d65d772e-9b97fc46",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Dona Manis Heritage Bakehouse, Katong",
-      "url": "https://sethlui.com/dona-manis-heritage-bakehouse-katong-singapore-jan-2026/",
-      "blurb": "The 30-year-old basement banana pie legend finally got a sit-down room in Katong — and it doubles as a stop on a city-wide Monopoly heritage trail, so your pastry run comes with a built-in side quest.",
+      "title": "Slow Boat Vinyl Listening Café, Tanjong Pagar",
+      "url": "https://www.factmagazines.com/singapore/nightlife/the-best-listening-bars-in-singapore-for-vibes-vinyl-and-cocktails",
+      "blurb": "A sibling-run listening café up a shophouse staircase where you pay by the hour and DJ your own afternoon — analogue, unhurried, and made for you and a disposable camera.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
