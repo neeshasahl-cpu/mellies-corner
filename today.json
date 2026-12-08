@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "perWindow": {
     "window-1": {
-      "title": "laurel.world — Laurel Schwulst's site",
-      "url": "https://laurelschwulst.com",
-      "blurb": "It's less a portfolio than a soft cream-colored room you wander through, where every project links sideways to another by year, medium, or friend — the kind of hand-made web object that'll make you want to rebuild your own site by midnight.",
+      "title": "WindowSwap",
+      "url": "https://www.window-swap.com/",
+      "blurb": "It drops you into a stranger's window somewhere in the world — ten minutes of someone's laundry line in Tellaro or rain on a Seoul balcony — and it's quiet, weirdly moving, and endlessly re-openable, plus it was built by a couple right there in Singapore.",
       "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "Cool but not “cool cool” — Kiko Mizuhara on Blackbird Spyplane",
-      "url": "https://www.blackbirdspyplane.com/p/cool-but-not-cool-cool-kiko-mizuhara-interview",
-      "blurb": "Spyplane at its goofiest and most obsessive, interviewing a Tokyo shapeshifter who acts, models, and designs — basically your side-quest energy in interview form.",
+      "title": "The end of short-form content — Embedded",
+      "url": "https://embedded.substack.com/p/the-end-of-short-form-content",
+      "blurb": "Kate Lindsay calls the time of death on the endless scroll and makes the case for going long — which feels like permission for exactly the kind of elaborate, deep-dive side quests you already throw yourself into.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Carrot Shrub (Nonalcoholic)",
-      "url": "https://punchdrink.com/recipes/carrot-shrub/",
-      "blurb": "It's a vinegar-bright, sesame-peppery, glowing-orange drink that starts with you pickling your own baby carrots — a side quest in a glass, and the exact shade of orange that photographs like a dream on film.",
+      "title": "Non-Alcoholic Old-Fashioned Mocktail",
+      "url": "https://feastandwest.com/old-fashioned-mocktail/",
+      "blurb": "",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Berghain As An Apartment, Suntanned Furniture, a Parisian Tiny House, and More",
-      "url": "https://www.sightunseen.com/2025/09/berghain-as-an-apartment-suntanned-furniture-a-parisian-tiny-house-and-more/",
-      "blurb": "Someone built their apartment to feel like Berghain and honestly that's the most Melany-coded commitment to a bit I've seen all week — plus sun-bleached furniture and a tiny Parisian house to steal ideas from.",
+      "title": "Home Tour: Tove Jansson's Helsinki atelier",
+      "url": "https://www.kinfolk.com/stories/home-tour-tove-janssons-helsinki-atelier/",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Yunma Bakehouse, Purvis Street",
-      "url": "https://thesmartlocal.com/read/restaurants-cafes-2026/",
-      "blurb": "A brand-new bakehouse hiding behind construction scaffolding off Purvis Street slinging $2.20 pastries — go now, shoot it on film, and feel smug that you found it before the hoarding comes down.",
+      "title": "Soft Order, Bukit Merah",
+      "url": "https://thehoneycombers.com/singapore/soft-order-review-singapore/",
+      "blurb": "A barely-opened Bukit Merah cafe with Seoul-cool bones, an in-house bakery and drinks too pretty to drink — go now while it still feels like your discovery, and bring the film camera.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
