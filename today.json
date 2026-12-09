@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "perWindow": {
     "window-1": {
-      "title": "WindowSwap",
-      "url": "https://www.window-swap.com/",
-      "blurb": "It drops you into a stranger's window somewhere in the world — ten minutes of someone's laundry line in Tellaro or rain on a Seoul balcony — and it's quiet, weirdly moving, and endlessly re-openable, plus it was built by a couple right there in Singapore.",
+      "title": "WigglyPaint",
+      "url": "https://www.wigglypaint.art/",
+      "blurb": "Every line you draw squirms and squeaks like it's alive, and you can export the whole wobbly mess as a GIF — it's the most charmingly imperfect drawing tool on the internet and I fully expect to see it in your next persona shoot's title cards.",
       "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "The end of short-form content — Embedded",
-      "url": "https://embedded.substack.com/p/the-end-of-short-form-content",
-      "blurb": "Kate Lindsay calls the time of death on the endless scroll and makes the case for going long — which feels like permission for exactly the kind of elaborate, deep-dive side quests you already throw yourself into.",
+      "title": "Colossal",
+      "url": "https://www.thisiscolossal.com",
+      "blurb": "It's a daily drip of people who went way too far on a handmade idea — thread portraits, stop-motion obsessives, clay worlds — and you'll come away with three new side quests before lunch.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Non-Alcoholic Old-Fashioned Mocktail",
-      "url": "https://feastandwest.com/old-fashioned-mocktail/",
-      "blurb": "",
+      "title": "Cucumber Basil & Citrus Mocktail",
+      "url": "https://camillestyles.com/food/cucumber-basil-citrus-mocktail/",
+      "blurb": "You make your own basil syrup and pack the glass with hand-cut cucumber matchsticks — it's less a drink than a tiny green installation, and exactly the kind of fussy-on-purpose hosting move you'd commit to fully.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Home Tour: Tove Jansson's Helsinki atelier",
-      "url": "https://www.kinfolk.com/stories/home-tour-tove-janssons-helsinki-atelier/",
-      "blurb": "",
+      "title": "The Vintage Kitchen in This NYC Apartment Is Renter-Friendly",
+      "url": "https://www.apartmenttherapy.com/accent-walls-nyc-apartment-tour-37541786",
+      "blurb": "It's a rental made to look like it has decades of history behind it using nothing but paint and good junk-shop instincts — basically a side quest with your name on it.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Soft Order, Bukit Merah",
-      "url": "https://thehoneycombers.com/singapore/soft-order-review-singapore/",
-      "blurb": "A barely-opened Bukit Merah cafe with Seoul-cool bones, an in-house bakery and drinks too pretty to drink — go now while it still feels like your discovery, and bring the film camera.",
+      "title": "Wanglee Cafe, Toa Payoh",
+      "url": "https://danielfooddiary.com/2025/08/13/wangleecafe/",
+      "blurb": "Three brothers from a zi char family running a retro air-con kopitiam of kaya toast and chilli pan mee — it's heritage nostalgia you can actually eat, and the whole place is begging to be shot on 35mm.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
