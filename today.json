@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "perWindow": {
     "window-1": {
-      "title": "Pointer Pointer",
-      "url": "https://pointerpointer.com/",
-      "blurb": "",
-      "previewImage": "assets/previews/window-1-og.webp",
+      "title": "Internet Artifacts",
+      "url": "https://neal.fun/internet-artifacts/",
+      "blurb": "It's a scrollable museum of the early internet where you can actually poke the floppy disks and ICQ pings — pure Y2K-nostalgia raw material for your next persona shoot.",
+      "previewImage": "assets/previews/window-1.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "★ july newsletter ★ — film friends",
-      "url": "https://filmfriends.substack.com/p/july-newsletter",
-      "blurb": "It's a scrappy little film-photography newsletter that reads like a group chat of people who all shoot on expired stock and actually finish their rolls — grainy, warm, and exactly the kind of thing that'll have you digging out the point-and-shoot by Saturday.",
+      "title": "The end of short-form content — Embedded",
+      "url": "https://embedded.substack.com/p/the-end-of-short-form-content",
+      "blurb": "Kate Lindsay calls the time of death on the endless scroll and makes the case for going long — which feels like permission for exactly the kind of elaborate, deep-dive side quests you already throw yourself into.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Sour Plum Drink (Suan Mei Tang – 酸梅汤)",
-      "url": "https://thewoksoflife.com/sour-plum-drink-suan-mei-tang/",
-      "blurb": "A smoky, deep-magenta grandma-era cooler you simmer for an hour instead of shaking — heritage in a glass, and it photographs like a dream on film.",
+      "title": "Non-Alcoholic Espresso Stout Martini",
+      "url": "https://www.somegoodcleanfun.com/blog/guinness-00-stout-espresso-martini-mocktail",
+      "blurb": "A zero-proof espresso martini crossed with a stout — dark, foamy, absurdly photogenic in a coupe, and exactly the kind of committed-to-the-bit drink you'd hand someone at 10pm just to watch their face.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Inside a Maximalist Home Filled with Art, Antiques & Community",
-      "url": "https://www.youtube.com/watch?v=qmJyugDDOt4",
-      "blurb": "It's a house where nothing matches and everything has a story behind it, narrated by the person who dragged each piece home — exactly the kind of warm, overstuffed, friend-filled room you'd want to build and then throw a party in.",
+      "title": "Before & After: A Colorful, Modern Update for a Late 19th-Century Apartment",
+      "url": "https://www.thenordroom.com/before-after-colorful-1880s-stockholm-apartment/",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Behind Clay — the hidden room behind the pizza oven",
-      "url": "https://thesmartlocal.com/read/restaurants-cafes-2026/",
-      "blurb": "There's no sign and no door — you walk straight through a riverside pizzeria, past the wood-fired oven, into a secret 52-seat lounge serving mala pork belly out of a paper bag and foie gras pizza with tamarind, which feels like a place built specifically for you to show up overdressed and make an entire night of it.",
+      "title": "Pout Rooftop Cafe, South Bridge Road",
+      "url": "https://therantingpanda.com/2025/11/15/food-review-pout-rooftop-cafe-at-south-bridge-road-hidden-cafe-with-gorgeous-view-of-singapores-skyline/",
+      "blurb": "",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
