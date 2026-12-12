@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "perWindow": {
     "window-1": {
-      "title": "Internet Artifacts",
-      "url": "https://neal.fun/internet-artifacts/",
-      "blurb": "It's a scrollable museum of the early internet where you can actually poke the floppy disks and ICQ pings — pure Y2K-nostalgia raw material for your next persona shoot.",
+      "title": "net-art.org — Collaborative",
+      "url": "https://net-art.org/collaborative",
+      "blurb": "A whole index of net art that only exists because strangers keep showing up to add to it — exactly your kind of internet, and I fully expect you to end up building your own by Sunday.",
       "previewImage": "assets/previews/window-1.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "The end of short-form content — Embedded",
-      "url": "https://embedded.substack.com/p/the-end-of-short-form-content",
-      "blurb": "Kate Lindsay calls the time of death on the endless scroll and makes the case for going long — which feels like permission for exactly the kind of elaborate, deep-dive side quests you already throw yourself into.",
+      "title": "Web Curios",
+      "url": "https://www.webcurios.co.uk/",
+      "blurb": "It's one guy, every week, dragging back armfuls of the weirdest and most wonderful things on the internet with running commentary that's funnier than it has any right to be — pure side-quest fuel for you.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Non-Alcoholic Espresso Stout Martini",
-      "url": "https://www.somegoodcleanfun.com/blog/guinness-00-stout-espresso-martini-mocktail",
-      "blurb": "A zero-proof espresso martini crossed with a stout — dark, foamy, absurdly photogenic in a coupe, and exactly the kind of committed-to-the-bit drink you'd hand someone at 10pm just to watch their face.",
+      "title": "Mad World (Nonalcoholic)",
+      "url": "https://punchdrink.com/recipes/mad-world/",
+      "blurb": "",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Before & After: A Colorful, Modern Update for a Late 19th-Century Apartment",
-      "url": "https://www.thenordroom.com/before-after-colorful-1880s-stockholm-apartment/",
-      "blurb": "",
+      "title": "The Lafayette Hotel's Vintage Lamps",
+      "url": "https://www.homesandgardens.com/interior-design/lafayette-hotel-inspired-table-lamp",
+      "blurb": "You already know a room lives or dies by its lamps — this one's a love letter to the moody, thrifted, hotel-lobby glow you'd absolutely build a whole shoot around.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Pout Rooftop Cafe, South Bridge Road",
-      "url": "https://therantingpanda.com/2025/11/15/food-review-pout-rooftop-cafe-at-south-bridge-road-hidden-cafe-with-gorgeous-view-of-singapores-skyline/",
+      "title": "Honeycombers: New Cafes in Singapore (Sept 2026)",
+      "url": "https://thehoneycombers.com/singapore/new-cafes-singapore/",
       "blurb": "",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
