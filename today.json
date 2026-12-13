@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "perWindow": {
     "window-1": {
-      "title": "net-art.org — Collaborative",
-      "url": "https://net-art.org/collaborative",
-      "blurb": "A whole index of net art that only exists because strangers keep showing up to add to it — exactly your kind of internet, and I fully expect you to end up building your own by Sunday.",
-      "previewImage": "assets/previews/window-1.webp",
+      "title": "Cameron's World",
+      "url": "https://www.cameronsworld.net/",
+      "blurb": "An endless scroll of salvaged GeoCities GIFs and glitter dividers that feels like digging through a stranger's 1998 scrapbook — your DIY-typography, old-web heart is going to lose it.",
+      "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "Web Curios",
-      "url": "https://www.webcurios.co.uk/",
-      "blurb": "It's one guy, every week, dragging back armfuls of the weirdest and most wonderful things on the internet with running commentary that's funnier than it has any right to be — pure side-quest fuel for you.",
+      "title": "type.today journal — August 2026 digest",
+      "url": "https://type.today/en/journal/aug26",
+      "blurb": "",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Mad World (Nonalcoholic)",
-      "url": "https://punchdrink.com/recipes/mad-world/",
-      "blurb": "",
+      "title": "Salted Plum Soda (and a Salted Plum Americano)",
+      "url": "https://messyvegancook.com/salted-plum-soda-recipe-salted-plum-americano-coffee/",
+      "blurb": "It turns those jarred salted plums from the Asian provision shop into a fizzy, salty-sour soda — and then dares you to pour it over espresso, which is exactly the kind of committed-to-the-bit move you'd pull at your own dinner party.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "The Lafayette Hotel's Vintage Lamps",
-      "url": "https://www.homesandgardens.com/interior-design/lafayette-hotel-inspired-table-lamp",
-      "blurb": "You already know a room lives or dies by its lamps — this one's a love letter to the moody, thrifted, hotel-lobby glow you'd absolutely build a whole shoot around.",
+      "title": "Berghain As An Apartment, Suntanned Furniture, a Parisian Tiny House, and More",
+      "url": "https://www.sightunseen.com/2025/09/berghain-as-an-apartment-suntanned-furniture-a-parisian-tiny-house-and-more/",
+      "blurb": "Someone built their apartment to feel like Berghain and honestly that's the most Melany-coded commitment to a bit I've seen all week — plus sun-bleached furniture and a tiny Parisian house to steal ideas from.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Honeycombers: New Cafes in Singapore (Sept 2026)",
-      "url": "https://thehoneycombers.com/singapore/new-cafes-singapore/",
-      "blurb": "",
+      "title": "Dona Manis Heritage Bakehouse, Katong",
+      "url": "https://sethlui.com/dona-manis-heritage-bakehouse-katong-singapore-jan-2026/",
+      "blurb": "The 30-year-old basement banana pie legend finally got a sit-down room in Katong — and it doubles as a stop on a city-wide Monopoly heritage trail, so your pastry run comes with a built-in side quest.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
