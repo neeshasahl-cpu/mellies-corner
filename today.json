@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "perWindow": {
     "window-1": {
-      "title": "Cameron's World",
-      "url": "https://www.cameronsworld.net/",
-      "blurb": "An endless scroll of salvaged GeoCities GIFs and glitter dividers that feels like digging through a stranger's 1998 scrapbook — your DIY-typography, old-web heart is going to lose it.",
-      "previewImage": "assets/previews/window-1-og.webp",
+      "title": "Thisissand — Gallery",
+      "url": "https://thisissand.com/gallery/",
+      "blurb": "",
+      "previewImage": "assets/previews/window-1.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "type.today journal — August 2026 digest",
-      "url": "https://type.today/en/journal/aug26",
-      "blurb": "",
+      "title": "Dirt — internet culture newsletter",
+      "url": "https://dirt.fyi",
+      "blurb": "It's the newsletter for people who take memes, movies and fandom as seriously as you do — short, sharp dispatches from writers who are online in the good way, and you'll be screenshotting lines from it into your notes app by the second paragraph.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Salted Plum Soda (and a Salted Plum Americano)",
-      "url": "https://messyvegancook.com/salted-plum-soda-recipe-salted-plum-americano-coffee/",
-      "blurb": "It turns those jarred salted plums from the Asian provision shop into a fizzy, salty-sour soda — and then dares you to pour it over espresso, which is exactly the kind of committed-to-the-bit move you'd pull at your own dinner party.",
+      "title": "Mad World (Nonalcoholic)",
+      "url": "https://punchdrink.com/recipes/mad-world/",
+      "blurb": "",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Berghain As An Apartment, Suntanned Furniture, a Parisian Tiny House, and More",
-      "url": "https://www.sightunseen.com/2025/09/berghain-as-an-apartment-suntanned-furniture-a-parisian-tiny-house-and-more/",
-      "blurb": "Someone built their apartment to feel like Berghain and honestly that's the most Melany-coded commitment to a bit I've seen all week — plus sun-bleached furniture and a tiny Parisian house to steal ideas from.",
+      "title": "Before & After: A Colorful, Modern Update for a Late 19th-Century Apartment",
+      "url": "https://www.thenordroom.com/before-after-colorful-1880s-stockholm-apartment/",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Dona Manis Heritage Bakehouse, Katong",
-      "url": "https://sethlui.com/dona-manis-heritage-bakehouse-katong-singapore-jan-2026/",
-      "blurb": "The 30-year-old basement banana pie legend finally got a sit-down room in Katong — and it doubles as a stop on a city-wide Monopoly heritage trail, so your pastry run comes with a built-in side quest.",
+      "title": "Heap Seng Leong — Kaya Butter Toast & Kopi Gu You",
+      "url": "https://www.burpple.com/dishes/1053601/kaya-butter-toast",
+      "blurb": "",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
