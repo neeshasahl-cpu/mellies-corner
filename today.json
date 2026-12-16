@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "perWindow": {
     "window-1": {
-      "title": "Thisissand — Gallery",
-      "url": "https://thisissand.com/gallery/",
-      "blurb": "",
-      "previewImage": "assets/previews/window-1.webp",
+      "title": "Coffee Receipt Stories",
+      "url": "https://coffeereceiptstories.com",
+      "blurb": "Tiny illustrated stories drawn on the backs of real coffee receipts by Odding — pure analog, hand-made scrapbook charm, exactly the kind of quiet find you'd want to click through one receipt at a time.",
+      "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "Dirt — internet culture newsletter",
-      "url": "https://dirt.fyi",
-      "blurb": "It's the newsletter for people who take memes, movies and fandom as seriously as you do — short, sharp dispatches from writers who are online in the good way, and you'll be screenshotting lines from it into your notes app by the second paragraph.",
+      "title": "Proof of Hand",
+      "url": "https://studio2am.co/blogs/news/proof-of-hand-why-designers-are-reaching-for-imperfection-in-2026",
+      "blurb": "",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Mad World (Nonalcoholic)",
-      "url": "https://punchdrink.com/recipes/mad-world/",
+      "title": "Summertime Aguas Frescas",
+      "url": "https://cookieandkate.com/aguas-frescas-recipe/",
       "blurb": "",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Before & After: A Colorful, Modern Update for a Late 19th-Century Apartment",
-      "url": "https://www.thenordroom.com/before-after-colorful-1880s-stockholm-apartment/",
-      "blurb": "",
+      "title": "Freunde von Freunden — Home Visits",
+      "url": "https://www.freundevonfreunden.com/",
+      "blurb": "It's the nosy-friend archive of creatives' actual apartments — unstyled shelves, thrifted lamps, projects mid-sprawl — and it'll convince you that a room full of your own side-quest evidence beats any showroom.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Heap Seng Leong — Kaya Butter Toast & Kopi Gu You",
-      "url": "https://www.burpple.com/dishes/1053601/kaya-butter-toast",
-      "blurb": "",
+      "title": "MOZmoji 陌迹, Chinatown",
+      "url": "https://confirmgood.com/post/new-cafe-opening-mozmoji/",
+      "blurb": "You climb a staircase off Temple Street into a shophouse ceramics gallery where you get to pick your own handmade cup — each one modelled after a season or festival in the Chinese calendar — and then just sit there with cotton cheesecake and black sesame coffee like you live there.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
