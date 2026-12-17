@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "perWindow": {
     "window-1": {
-      "title": "The Deep Sea",
-      "url": "https://neal.fun/deep-sea/",
-      "blurb": "Wildcard detour — scroll straight down eleven kilometres into the black and watch the light die out as glowing, impossible creatures drift past at their real depths; it's the most patient, eerie, beautiful thing on the web and I guarantee you'll come out the other end wanting to build an anglerfish costume.",
+      "title": "Infinite Craft",
+      "url": "https://neal.fun/infinite-craft/",
+      "blurb": "",
       "previewImage": "assets/previews/window-1.webp",
-      "isWildcard": true
+      "isWildcard": false
     },
     "window-2": {
-      "title": "The return of the 'OG Instagram' aesthetic",
-      "url": "https://www.dazeddigital.com/life-culture/article/68363/1/return-og-instagram-aesthetic-curation-social-media-sepia-addison-rae-steve-lacy",
-      "blurb": "",
+      "title": "2026 is the Year of the Zine — Commonplace Zines",
+      "url": "https://commonplacezines.substack.com/p/2026-is-the-year-of-the-zine",
+      "blurb": "A tiny independent newsletter making the case that folded, stapled, gloriously imperfect paper is having its moment again — which feels like an engraved invitation for you to start a zine as your next side quest.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Red Shiso Mocktail",
-      "url": "https://www.nishikidori.com/en/blog/japanese-cocktail-recipe-red-shiso-mocktail-n119",
-      "blurb": "Red shiso steeps into a shocking electric-magenta that flips color the second citrus hits it, so you get a drink that's half herbal Japanese summer, half chemistry-set party trick — fully worth the photo.",
+      "title": "Agua Fresca",
+      "url": "https://www.loveandlemons.com/agua-fresca/",
+      "blurb": "",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Inside Jen Mankins' Scandi-Inspired Brooklyn Brownstone, Redone",
-      "url": "https://www.remodelista.com/posts/scandi-style-brooklyn/",
-      "blurb": "This one's the home of the woman who built Brooklyn's coolest indie boutique, so every corner has that shop-owner's eye — collected, warm, zero showroom energy — and I think you'll steal at least three ideas from the small details.",
+      "title": "Home Tour | Collector's House by Betsy Brown",
+      "url": "https://estliving.com/home-tour-collectors-house-betsy-brown-shepard-davis-architects/",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Dona Manis Heritage Bakehouse, Katong",
-      "url": "https://sethlui.com/dona-manis-heritage-bakehouse-katong-singapore-jan-2026/",
-      "blurb": "The 30-year-old basement banana pie legend finally got a sit-down room in Katong — and it doubles as a stop on a city-wide Monopoly heritage trail, so your pastry run comes with a built-in side quest.",
+      "title": "Three Bowls: Sabah Style Pork Chop Kolo Mee",
+      "url": "https://ieatishootipost.sg/three-bowls-sabah-style-pork-chop-kolo-mee/",
+      "blurb": "Dr Leslie just found a hawker doing Sabah-style kolo mee with a crispy pork chop on top — a noodle you can't get anywhere else here, which makes it exactly the kind of one-stall pilgrimage you'd turn into a whole Saturday.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
