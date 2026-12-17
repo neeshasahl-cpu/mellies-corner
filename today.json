@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "perWindow": {
     "window-1": {
-      "title": "Coffee Receipt Stories",
-      "url": "https://coffeereceiptstories.com",
-      "blurb": "Tiny illustrated stories drawn on the backs of real coffee receipts by Odding — pure analog, hand-made scrapbook charm, exactly the kind of quiet find you'd want to click through one receipt at a time.",
-      "previewImage": "assets/previews/window-1-og.webp",
-      "isWildcard": false
+      "title": "The Deep Sea",
+      "url": "https://neal.fun/deep-sea/",
+      "blurb": "Wildcard detour — scroll straight down eleven kilometres into the black and watch the light die out as glowing, impossible creatures drift past at their real depths; it's the most patient, eerie, beautiful thing on the web and I guarantee you'll come out the other end wanting to build an anglerfish costume.",
+      "previewImage": "assets/previews/window-1.webp",
+      "isWildcard": true
     },
     "window-2": {
-      "title": "Proof of Hand",
-      "url": "https://studio2am.co/blogs/news/proof-of-hand-why-designers-are-reaching-for-imperfection-in-2026",
+      "title": "The return of the 'OG Instagram' aesthetic",
+      "url": "https://www.dazeddigital.com/life-culture/article/68363/1/return-og-instagram-aesthetic-curation-social-media-sepia-addison-rae-steve-lacy",
       "blurb": "",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Summertime Aguas Frescas",
-      "url": "https://cookieandkate.com/aguas-frescas-recipe/",
-      "blurb": "",
+      "title": "Red Shiso Mocktail",
+      "url": "https://www.nishikidori.com/en/blog/japanese-cocktail-recipe-red-shiso-mocktail-n119",
+      "blurb": "Red shiso steeps into a shocking electric-magenta that flips color the second citrus hits it, so you get a drink that's half herbal Japanese summer, half chemistry-set party trick — fully worth the photo.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Freunde von Freunden — Home Visits",
-      "url": "https://www.freundevonfreunden.com/",
-      "blurb": "It's the nosy-friend archive of creatives' actual apartments — unstyled shelves, thrifted lamps, projects mid-sprawl — and it'll convince you that a room full of your own side-quest evidence beats any showroom.",
+      "title": "Inside Jen Mankins' Scandi-Inspired Brooklyn Brownstone, Redone",
+      "url": "https://www.remodelista.com/posts/scandi-style-brooklyn/",
+      "blurb": "This one's the home of the woman who built Brooklyn's coolest indie boutique, so every corner has that shop-owner's eye — collected, warm, zero showroom energy — and I think you'll steal at least three ideas from the small details.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "MOZmoji 陌迹, Chinatown",
-      "url": "https://confirmgood.com/post/new-cafe-opening-mozmoji/",
-      "blurb": "You climb a staircase off Temple Street into a shophouse ceramics gallery where you get to pick your own handmade cup — each one modelled after a season or festival in the Chinese calendar — and then just sit there with cotton cheesecake and black sesame coffee like you live there.",
+      "title": "Dona Manis Heritage Bakehouse, Katong",
+      "url": "https://sethlui.com/dona-manis-heritage-bakehouse-katong-singapore-jan-2026/",
+      "blurb": "The 30-year-old basement banana pie legend finally got a sit-down room in Katong — and it doubles as a stop on a city-wide Monopoly heritage trail, so your pastry run comes with a built-in side quest.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
