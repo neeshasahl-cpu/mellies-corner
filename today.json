@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "perWindow": {
     "window-1": {
-      "title": "The Useless Web",
-      "url": "https://theuselessweb.com/",
+      "title": "The Zoomquilt",
+      "url": "https://zoomquilt.org/",
       "blurb": "",
       "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "Tedium: The Dull Side of the Internet",
-      "url": "https://tedium.co",
-      "blurb": "It goes absurdly deep on the unglamorous stuff — dead software, forgotten gadgets, weird old fonts — and every issue reads like a side quest someone left out for you to pick up.",
+      "title": "Charlotte Rohde's new typeface has heart-dotted i's and a plan to overwrite problematic men",
+      "url": "https://www.itsnicethat.com/articles/charlotte-rohde-oficia-mono-typography-graphic-design-project-190826",
+      "blurb": "A typeface designed as a full character — heart-dotted i's, a feminist bit committed all the way to the end, and a launch campaign shot to look like a photocopier running out of toner — which is exactly the kind of type-as-persona nonsense you'd stay up all night making yourself.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Sixth Hour, A Zero-Proof Drink",
-      "url": "https://imbibemagazine.com/recipe/sixth-hour-a-zero-proof-drink/",
-      "blurb": "",
+      "title": "Classic Vietnamese Plum Soda (Soda Xí Muội)",
+      "url": "https://greenheartlove.com/classic-vietnamese-plum-soda/",
+      "blurb": "Salty-sour preserved plum drowned in fizz over cracked ice — it's the nostalgic, slightly feral cousin of every polite floral mocktail, and you get to eat the plum at the end like a prize.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Barcelona Remodel by Conti Cert: '70s Style Redux",
-      "url": "https://www.remodelista.com/posts/conti-cert-mitre-project-barcelona/",
-      "blurb": "You already know how to commit to a persona, so here's a whole apartment doing it — '70s Barcelona reworked with real warmth instead of costume-y nostalgia, and about five ideas in here you could steal for one corner of your place this weekend.",
+      "title": "Tour a Family of Four's Maximalist East Harlem Apartment",
+      "url": "https://www.apartmenttherapy.com/maximalist-east-harlem-apartment-37537104",
+      "blurb": "This is a rental absolutely crammed with color and collected junk-with-soul, and it'll give you permission to stop leaving empty walls and just hang the thing.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Cafe Yasuragi, Millenia Walk",
+      "title": "Visitors, Tanjong Pagar Plaza",
       "url": "https://thehoneycombers.com/singapore/new-cafes-singapore/",
-      "blurb": "Tucked inside Millenia Walk with deep teal walls and tan leather booths, it's a moody little hideout that basically begs you to bring the film camera and shoot a whole persona in the corner booth.",
+      "blurb": "",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
