@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "perWindow": {
     "window-1": {
-      "title": "The Zoomquilt",
-      "url": "https://zoomquilt.org/",
+      "title": "MapCrunch Gallery",
+      "url": "https://www.mapcrunch.com/gallery",
       "blurb": "",
-      "previewImage": "assets/previews/window-1-og.webp",
+      "previewImage": "assets/previews/window-1.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "Charlotte Rohde's new typeface has heart-dotted i's and a plan to overwrite problematic men",
-      "url": "https://www.itsnicethat.com/articles/charlotte-rohde-oficia-mono-typography-graphic-design-project-190826",
-      "blurb": "A typeface designed as a full character — heart-dotted i's, a feminist bit committed all the way to the end, and a launch campaign shot to look like a photocopier running out of toner — which is exactly the kind of type-as-persona nonsense you'd stay up all night making yourself.",
+      "title": "One Photographer's Decade of Dressing up as Dolly Parton",
+      "url": "https://www.anothermag.com/art-photography/14782/dolly-parton-alice-hawkin-interview-dear-dolly-baron",
+      "blurb": "Ten years of one woman fully becoming Dolly — it's the most committed-to-the-bit persona project I've seen in ages, and it's basically your side-quest philosophy with a wig and a rhinestone budget.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Classic Vietnamese Plum Soda (Soda Xí Muội)",
-      "url": "https://greenheartlove.com/classic-vietnamese-plum-soda/",
-      "blurb": "Salty-sour preserved plum drowned in fizz over cracked ice — it's the nostalgic, slightly feral cousin of every polite floral mocktail, and you get to eat the plum at the end like a prize.",
+      "title": "Doctor Pepo's Tonic (Zero-Proof)",
+      "url": "https://imbibemagazine.com/recipe/zero-proof-recipe-doctor-pepos-tonic/",
+      "blurb": "This one's got apothecary energy — a little spice, a little bitterness, a name fully committed to the bit — and it's exactly the kind of drink worth building a whole evening persona around.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Tour a Family of Four's Maximalist East Harlem Apartment",
-      "url": "https://www.apartmenttherapy.com/maximalist-east-harlem-apartment-37537104",
-      "blurb": "This is a rental absolutely crammed with color and collected junk-with-soul, and it'll give you permission to stop leaving empty walls and just hang the thing.",
+      "title": "Inside a Maximalist Home Filled with Art, Antiques & Community",
+      "url": "https://www.youtube.com/watch?v=qmJyugDDOt4",
+      "blurb": "It's a house where nothing matches and everything has a story behind it, narrated by the person who dragged each piece home — exactly the kind of warm, overstuffed, friend-filled room you'd want to build and then throw a party in.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Visitors, Tanjong Pagar Plaza",
-      "url": "https://thehoneycombers.com/singapore/new-cafes-singapore/",
-      "blurb": "",
+      "title": "Yunma Bakehouse, Purvis Street",
+      "url": "https://thesmartlocal.com/read/restaurants-cafes-2026/",
+      "blurb": "A brand-new bakehouse hiding behind construction scaffolding off Purvis Street slinging $2.20 pastries — go now, shoot it on film, and feel smug that you found it before the hoarding comes down.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
