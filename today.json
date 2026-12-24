@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "perWindow": {
     "window-1": {
       "title": "Orb Farm",
@@ -9,9 +9,9 @@
       "isWildcard": false
     },
     "window-2": {
-      "title": "The Substack Stars: 21 Newsletters Your Favorite Writers Can't Get Enough Of",
-      "url": "https://www.culturedmag.com/article/2026/02/25/substack-top-newsletters-2025/",
-      "blurb": "",
+      "title": "The radical reasons why you dream of making things by hand",
+      "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
+      "blurb": "This one makes the case that your hand-sewn costumes and ancestry archives aren't hobbies but a quiet rebellion — a whole essay arguing that the urge to master something with your hands is the most radical thing you can do.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
@@ -23,16 +23,16 @@
       "isWildcard": false
     },
     "window-4": {
-      "title": "Best of 2025: Living Rooms (The Nordroom)",
-      "url": "https://www.thenordroom.com/best-of-2025-living-rooms/",
-      "blurb": "A whole year of warm, collected, lamp-lit living rooms in one scroll — the kind where every object clearly has a story, which is exactly how your place already works.",
+      "title": "Freunde von Freunden — Home Visits",
+      "url": "https://www.freundevonfreunden.com/",
+      "blurb": "It's the nosy-friend archive of creatives' actual apartments — unstyled shelves, thrifted lamps, projects mid-sprawl — and it'll convince you that a room full of your own side-quest evidence beats any showroom.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Mary Grace Café, Tras Street",
-      "url": "https://www.tatlerasia.com/dining/food/filipino-bakery-cafe-mary-grace-is-opening-in-singapore-2026",
-      "blurb": "",
+      "title": "Elijah Pies Joo Chiat (new flagship)",
+      "url": "https://ordinarypatrons.com/2026/09/13/elijah-pies-joo-chiat-review/",
+      "blurb": "A snow crab laksa pie is exactly the kind of heritage-meets-nonsense mashup you'd invent yourself, so go eat one in Joo Chiat before someone else claims the idea.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
