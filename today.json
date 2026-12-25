@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "perWindow": {
     "window-1": {
       "title": "Orb Farm",
@@ -9,30 +9,30 @@
       "isWildcard": false
     },
     "window-2": {
-      "title": "The radical reasons why you dream of making things by hand",
-      "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
-      "blurb": "This one makes the case that your hand-sewn costumes and ancestry archives aren't hobbies but a quiet rebellion — a whole essay arguing that the urge to master something with your hands is the most radical thing you can do.",
+      "title": "type.today journal — August 2026 digest",
+      "url": "https://type.today/en/journal/aug26",
+      "blurb": "",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Pandan Colada (Mocktail)",
-      "url": "https://mathieuteisseire.com/inspiration/recipes/pandan-colada/",
-      "blurb": "It's kaya toast and pandan chiffon cake reincarnated as a creamy green tiki drink — zero proof, absurdly photogenic, and exactly the kind of thing you'd make a whole persona shoot around.",
+      "title": "Doctor Pepo's Tonic (Zero-Proof)",
+      "url": "https://imbibemagazine.com/recipe/zero-proof-recipe-doctor-pepos-tonic/",
+      "blurb": "This one's got apothecary energy — a little spice, a little bitterness, a name fully committed to the bit — and it's exactly the kind of drink worth building a whole evening persona around.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Freunde von Freunden — Home Visits",
-      "url": "https://www.freundevonfreunden.com/",
-      "blurb": "It's the nosy-friend archive of creatives' actual apartments — unstyled shelves, thrifted lamps, projects mid-sprawl — and it'll convince you that a room full of your own side-quest evidence beats any showroom.",
+      "title": "Inside a Vintage-Filled NYC Home (Sight Unseen)",
+      "url": "https://www.sightunseen.com/2025/12/enter-our-12k-furniture-and-lighting-giveaway-tour-a-vintage-filled-nyc-home-and-more/",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Elijah Pies Joo Chiat (new flagship)",
-      "url": "https://ordinarypatrons.com/2026/09/13/elijah-pies-joo-chiat-review/",
-      "blurb": "A snow crab laksa pie is exactly the kind of heritage-meets-nonsense mashup you'd invent yourself, so go eat one in Joo Chiat before someone else claims the idea.",
+      "title": "Behind Clay — the hidden room behind the pizza oven",
+      "url": "https://thesmartlocal.com/read/restaurants-cafes-2026/",
+      "blurb": "There's no sign and no door — you walk straight through a riverside pizzeria, past the wood-fired oven, into a secret 52-seat lounge serving mala pork belly out of a paper bag and foie gras pizza with tamarind, which feels like a place built specifically for you to show up overdressed and make an entire night of it.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
