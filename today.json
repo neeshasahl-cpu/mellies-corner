@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "perWindow": {
     "window-1": {
-      "title": "Orb Farm",
-      "url": "https://orb.farm/",
-      "blurb": "It's a tiny sealed pixel ecosystem you seed with sand, algae and little shrimp and then fuss over for hours — basically a side quest in a jar, and I know you'll name the fish.",
+      "title": "Weavesilk",
+      "url": "https://weavesilk.com",
+      "blurb": "Drag your cursor and it blooms into mirrored glowing filaments — it's less a toy than an instrument, and you'll absolutely end up screenshotting one and building a whole poster around it.",
       "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "type.today journal — August 2026 digest",
-      "url": "https://type.today/en/journal/aug26",
-      "blurb": "",
+      "title": "Cool but not “cool cool” — Kiko Mizuhara on Blackbird Spyplane",
+      "url": "https://www.blackbirdspyplane.com/p/cool-but-not-cool-cool-kiko-mizuhara-interview",
+      "blurb": "Spyplane at its goofiest and most obsessive, interviewing a Tokyo shapeshifter who acts, models, and designs — basically your side-quest energy in interview form.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Doctor Pepo's Tonic (Zero-Proof)",
-      "url": "https://imbibemagazine.com/recipe/zero-proof-recipe-doctor-pepos-tonic/",
-      "blurb": "This one's got apothecary energy — a little spice, a little bitterness, a name fully committed to the bit — and it's exactly the kind of drink worth building a whole evening persona around.",
+      "title": "Salted Plum Soda (and a Salted Plum Americano)",
+      "url": "https://messyvegancook.com/salted-plum-soda-recipe-salted-plum-americano-coffee/",
+      "blurb": "It turns those jarred salted plums from the Asian provision shop into a fizzy, salty-sour soda — and then dares you to pour it over espresso, which is exactly the kind of committed-to-the-bit move you'd pull at your own dinner party.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Inside a Vintage-Filled NYC Home (Sight Unseen)",
-      "url": "https://www.sightunseen.com/2025/12/enter-our-12k-furniture-and-lighting-giveaway-tour-a-vintage-filled-nyc-home-and-more/",
-      "blurb": "",
+      "title": "Home for the Holidays with Apartamento",
+      "url": "https://www.apartamentomagazine.com/stories/home-for-the-holidays-with-apartamento/",
+      "blurb": "Apartamento never styles a room so much as lets it accumulate, and this is a whole edit of odd lamps, lumpy ceramics and good books to build a space out of — which is basically your decorating philosophy already, just with better taste in clutter.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
