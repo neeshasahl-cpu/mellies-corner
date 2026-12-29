@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "perWindow": {
     "window-1": {
-      "title": "Max Bittker's Projects",
-      "url": "https://maxbittker.com/projects/",
-      "blurb": "This is the whole toybox of the guy who made river.maxbittker.com — falling-sand worlds, generative gardens, tiny strange tools — and I think you'll fall down it for an hour and come out with three new side quests.",
-      "previewImage": "assets/previews/window-1.webp",
+      "title": "River — a visual connection engine",
+      "url": "https://river.maxbittker.com/",
+      "blurb": "It's an image-drift toy where every picture pulls you sideways into the next one — put on the \"find Ancient Ceramics\" or \"Cool Sword\" challenge and you'll surface twenty minutes later with a whole moodboard you didn't know you were building.",
+      "previewImage": "assets/previews/window-1-og.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "Strictly Sweden — the strict list",
-      "url": "https://strictlythegoodstuff.substack.com/p/strictly-sweden",
-      "blurb": "Denna curates like you do — obsessively specific, zero filler — and this fresh Sweden deep-dive is basically a side quest itinerary waiting for you to claim it.",
+      "title": "Dirt — internet culture newsletter",
+      "url": "https://dirt.fyi",
+      "blurb": "It's the newsletter for people who take memes, movies and fandom as seriously as you do — short, sharp dispatches from writers who are online in the good way, and you'll be screenshotting lines from it into your notes app by the second paragraph.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Classic Vietnamese Plum Soda (Soda Xí Muội)",
-      "url": "https://greenheartlove.com/classic-vietnamese-plum-soda/",
-      "blurb": "Salty-sour preserved plum drowned in fizz over cracked ice — it's the nostalgic, slightly feral cousin of every polite floral mocktail, and you get to eat the plum at the end like a prize.",
+      "title": "Doctor Pepo's Tonic (Zero-Proof)",
+      "url": "https://imbibemagazine.com/recipe/zero-proof-recipe-doctor-pepos-tonic/",
+      "blurb": "This one's got apothecary energy — a little spice, a little bitterness, a name fully committed to the bit — and it's exactly the kind of drink worth building a whole evening persona around.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "The Selby — Inside Creative People's Homes",
-      "url": "https://theselby.com/",
-      "blurb": "It's basically permission to let your rooms look like your brain — every shelf, taped photo and inherited lamp doing the decorating for you.",
+      "title": "Home Tour | Collector's House by Betsy Brown",
+      "url": "https://estliving.com/home-tour-collectors-house-betsy-brown-shepard-davis-architects/",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Mad Roaster's Slow Bar, Enabling Village",
-      "url": "https://nom.sg/blogs/news/hidden-cafes-singapore",
-      "blurb": "A slow bar buried inside Enabling Village, run by a team that hires refugees and pours coffee like it's a ritual — exactly the kind of place you'd sit in for three hours, sketch something, and end up befriending the barista.",
+      "title": "Honeycombers: New Cafes in Singapore (Sept 2026)",
+      "url": "https://thehoneycombers.com/singapore/new-cafes-singapore/",
+      "blurb": "",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
