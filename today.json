@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "perWindow": {
     "window-1": {
-      "title": "River — a visual connection engine",
-      "url": "https://river.maxbittker.com/",
-      "blurb": "It's an image-drift toy where every picture pulls you sideways into the next one — put on the \"find Ancient Ceramics\" or \"Cool Sword\" challenge and you'll surface twenty minutes later with a whole moodboard you didn't know you were building.",
-      "previewImage": "assets/previews/window-1-og.webp",
+      "title": "Every Place at Once",
+      "url": "https://everynoise.com/everyplace.cgi",
+      "blurb": "It's the Every Noise map rebuilt as cities instead of genres — click Singapore and find out which places on earth are listening like you are, then fall down a rabbit hole into someone else's hometown radio.",
+      "previewImage": "assets/previews/window-1.webp",
       "isWildcard": false
     },
     "window-2": {
-      "title": "Dirt — internet culture newsletter",
-      "url": "https://dirt.fyi",
-      "blurb": "It's the newsletter for people who take memes, movies and fandom as seriously as you do — short, sharp dispatches from writers who are online in the good way, and you'll be screenshotting lines from it into your notes app by the second paragraph.",
+      "title": "type.today journal — August 2026 digest",
+      "url": "https://type.today/en/journal/aug26",
+      "blurb": "",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Doctor Pepo's Tonic (Zero-Proof)",
-      "url": "https://imbibemagazine.com/recipe/zero-proof-recipe-doctor-pepos-tonic/",
-      "blurb": "This one's got apothecary energy — a little spice, a little bitterness, a name fully committed to the bit — and it's exactly the kind of drink worth building a whole evening persona around.",
+      "title": "Lychee Mocktail With Rose",
+      "url": "https://mindfulmocktail.com/lychee-mocktail/",
+      "blurb": "Canned lychee syrup, rosewater and lime in a glass — it's basically a childhood dessert-stall memory turned into a drink, and that shameless pink is going to photograph beautifully on film.",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Home Tour | Collector's House by Betsy Brown",
-      "url": "https://estliving.com/home-tour-collectors-house-betsy-brown-shepard-davis-architects/",
-      "blurb": "",
+      "title": "Inside Jen Mankins' Scandi-Inspired Brooklyn Brownstone, Redone",
+      "url": "https://www.remodelista.com/posts/scandi-style-brooklyn/",
+      "blurb": "This one's the home of the woman who built Brooklyn's coolest indie boutique, so every corner has that shop-owner's eye — collected, warm, zero showroom energy — and I think you'll steal at least three ideas from the small details.",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Honeycombers: New Cafes in Singapore (Sept 2026)",
-      "url": "https://thehoneycombers.com/singapore/new-cafes-singapore/",
-      "blurb": "",
+      "title": "Takara House, Haji Lane",
+      "url": "https://hungrygowhere.com/food-news/takara-house-haji-lane/",
+      "blurb": "A blue-fronted vintage shop with a tiny patisserie hiding up the stairs — you'd go for the tart, stay two hours digging through the trinkets, and leave with three new project ideas and a roll of photobooth strips.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
