@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "perWindow": {
     "window-1": {
-      "title": "Every Place at Once",
-      "url": "https://everynoise.com/everyplace.cgi",
-      "blurb": "It's the Every Noise map rebuilt as cities instead of genres — click Singapore and find out which places on earth are listening like you are, then fall down a rabbit hole into someone else's hometown radio.",
-      "previewImage": "assets/previews/window-1.webp",
+      "title": "ssh.place — Timelapses",
+      "url": "https://ssh.place/timelapse",
+      "blurb": "Watch a whole day of strangers quietly fighting and collaborating over one 200×60 pixel canvas replay as a GIF — it's a tiny communal folk-art archive made entirely in a terminal, and I think you'll want to go claim a corner of it.",
+      "previewImage": null,
       "isWildcard": false
     },
     "window-2": {
-      "title": "type.today journal — August 2026 digest",
-      "url": "https://type.today/en/journal/aug26",
-      "blurb": "",
+      "title": "The radical reasons why you dream of making things by hand",
+      "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
+      "blurb": "This one makes the case that your hand-sewn costumes and ancestry archives aren't hobbies but a quiet rebellion — a whole essay arguing that the urge to master something with your hands is the most radical thing you can do.",
       "previewImage": "assets/previews/window-2.webp",
       "isWildcard": false
     },
     "window-3": {
-      "title": "Lychee Mocktail With Rose",
-      "url": "https://mindfulmocktail.com/lychee-mocktail/",
-      "blurb": "Canned lychee syrup, rosewater and lime in a glass — it's basically a childhood dessert-stall memory turned into a drink, and that shameless pink is going to photograph beautifully on film.",
+      "title": "Sixth Hour, A Zero-Proof Drink",
+      "url": "https://imbibemagazine.com/recipe/sixth-hour-a-zero-proof-drink/",
+      "blurb": "",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
@@ -30,9 +30,9 @@
       "isWildcard": false
     },
     "window-5": {
-      "title": "Takara House, Haji Lane",
-      "url": "https://hungrygowhere.com/food-news/takara-house-haji-lane/",
-      "blurb": "A blue-fronted vintage shop with a tiny patisserie hiding up the stairs — you'd go for the tart, stay two hours digging through the trinkets, and leave with three new project ideas and a roll of photobooth strips.",
+      "title": "Visitors, Tanjong Pagar Plaza",
+      "url": "https://thehoneycombers.com/singapore/new-cafes-singapore/",
+      "blurb": "",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
