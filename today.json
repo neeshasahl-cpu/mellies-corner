@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "perWindow": {
     "window-1": {
-      "title": "ssh.place — Timelapses",
-      "url": "https://ssh.place/timelapse",
-      "blurb": "Watch a whole day of strangers quietly fighting and collaborating over one 200×60 pixel canvas replay as a GIF — it's a tiny communal folk-art archive made entirely in a terminal, and I think you'll want to go claim a corner of it.",
-      "previewImage": null,
+      "title": "MapCrunch Gallery",
+      "url": "https://www.mapcrunch.com/gallery",
+      "blurb": "",
+      "previewImage": "assets/previews/window-1.webp",
       "isWildcard": false
     },
     "window-2": {
@@ -16,23 +16,23 @@
       "isWildcard": false
     },
     "window-3": {
-      "title": "Sixth Hour, A Zero-Proof Drink",
-      "url": "https://imbibemagazine.com/recipe/sixth-hour-a-zero-proof-drink/",
+      "title": "Summertime Aguas Frescas",
+      "url": "https://cookieandkate.com/aguas-frescas-recipe/",
       "blurb": "",
       "previewImage": "assets/previews/window-3.webp",
       "isWildcard": false
     },
     "window-4": {
-      "title": "Inside Jen Mankins' Scandi-Inspired Brooklyn Brownstone, Redone",
-      "url": "https://www.remodelista.com/posts/scandi-style-brooklyn/",
-      "blurb": "This one's the home of the woman who built Brooklyn's coolest indie boutique, so every corner has that shop-owner's eye — collected, warm, zero showroom energy — and I think you'll steal at least three ideas from the small details.",
+      "title": "Nine dining areas styled with artfully mismatched chairs",
+      "url": "https://www.dezeen.com/2025/03/15/mismatched-chairs-dining-rooms-lookbook/",
+      "blurb": "",
       "previewImage": "assets/previews/window-4.webp",
       "isWildcard": false
     },
     "window-5": {
-      "title": "Visitors, Tanjong Pagar Plaza",
-      "url": "https://thehoneycombers.com/singapore/new-cafes-singapore/",
-      "blurb": "",
+      "title": "Three Bowls: Sabah Style Pork Chop Kolo Mee",
+      "url": "https://ieatishootipost.sg/three-bowls-sabah-style-pork-chop-kolo-mee/",
+      "blurb": "Dr Leslie just found a hawker doing Sabah-style kolo mee with a crispy pork chop on top — a noodle you can't get anywhere else here, which makes it exactly the kind of one-stall pilgrimage you'd turn into a whole Saturday.",
       "previewImage": "assets/previews/window-5.webp",
       "isWildcard": false
     }
